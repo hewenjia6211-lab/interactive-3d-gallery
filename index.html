@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1f0e7">
+  <meta name="description" content="四个可以直接打开体验的互动 3D 作品。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="互动 3D 展厅">
+  <meta property="og:description" content="骑车兜风、观察小鹿、驾驶直升机、捏开彩虹果冻。选一个作品直接体验。">
+  <meta property="og:url" content="https://hewenjia6211-lab.github.io/interactive-3d-gallery/">
+  <title>互动 3D 展厅</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: 'Atkinson Hyperlegible Next', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+      color: #162722;
+      background: #f1f0e7;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(ellipse at 82% 2%, #dbe9e3, transparent 55%);
+    }
+    main {
+      width: min(100% - 2.5rem, 61rem);
+      margin-inline: auto;
+      padding-block: clamp(2.75rem, 9vw, 7rem) clamp(2rem, 7vw, 4.5rem);
+    }
+    h1 {
+      font-size: clamp(2.25rem, 8vw, 5.75rem);
+      letter-spacing: -.06em;
+      line-height: 1.08;
+      margin: 0 0 .85rem;
+    }
+    .intro {
+      margin: 0 0 clamp(1.55rem, 4vw, 2.8rem);
+      color: #43534c;
+      font-size: clamp(1rem, 2.4vw, 1.17rem);
+      line-height: 1.65;
+    }
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .9rem;
+    }
+    li { --tint: #e5f0eb; --accent: #216951; }
+    .forest { --tint: #e8eddb; --accent: #546a37; }
+    .city { --tint: #e8edf4; --accent: #3c5886; }
+    .lab { --tint: #f3e8ee; --accent: #824d75; }
+    .work {
+      height: 100%;
+      min-height: 9.4rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .7rem;
+      color: inherit;
+      background: var(--tint);
+      padding: 1.2rem clamp(.9rem, 3vw, 1.75rem);
+      border: 1px solid #16272223;
+      border-radius: .45rem 1rem 1rem .45rem;
+      border-left: .3rem solid var(--accent);
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .work:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .work:active { border-color: var(--accent); }
+    h2 {
+      margin: 0 0 .45rem;
+      font-size: clamp(1.17rem, 3.4vw, 1.55rem);
+      line-height: 1.24;
+    }
+    .summary {
+      display: block;
+      color: #43534c;
+      font-size: 1rem;
+      line-height: 1.54;
+    }
+    .action {
+      flex-shrink: 0;
+      padding: .46em .76em;
+      color: #fff;
+      background: var(--accent);
+      border-radius: 999px;
+      font-weight: 650;
+      font-size: .875rem;
+    }
+    @media (hover: hover) {
+      .work:hover { border-color: var(--accent); }
+    }
+    @media (max-width: 680px) {
+      ul { grid-template-columns: 1fr; gap: .65rem; }
+      .work { min-height: 6rem; }
+    }
+    @media (max-width: 360px) {
+      main { width: calc(100% - 1.5rem); }
+      .summary { font-size: .9375rem; }
+    }
+  </style>
+</head>
+<body>
+  <main aria-labelledby="gallery-title">
+    <h1 id="gallery-title">互动 3D 展厅</h1>
+    <p class="intro">选一个作品，点开就能玩。</p>
+    <ul>
+      <li class="coast">
+        <a class="work" href="./pelican/">
+          <div><h2>鹈鹕去兜风</h2><span class="summary">在潮岸骑车，换个镜头看看日落。</span></div>
+          <span class="action" aria-hidden="true">打开</span>
+        </a>
+      </li>
+      <li class="forest">
+        <a class="work" href="./deer/">
+          <div><h2>林间小鹿</h2><span class="summary">切换小鹿的动作，转动视角观察它的四肢。</span></div>
+          <span class="action" aria-hidden="true">打开</span>
+        </a>
+      </li>
+      <li class="city">
+        <a class="work" href="./helicopter/">
+          <div><h2>城市救援直升机</h2><span class="summary">从楼顶起飞绕城，再拆开机身看看。</span></div>
+          <span class="action" aria-hidden="true">打开</span>
+        </a>
+      </li>
+      <li class="lab">
+        <a class="work" href="./jelly/">
+          <div><h2>果冻实验室</h2><span class="summary">捏一捏、切一刀，看看果冻怎么动。</span></div>
+          <span class="action" aria-hidden="true">打开</span>
+        </a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
